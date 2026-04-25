@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg-soft: #f7fbff;
+  --bg-warm: #fffdf8;
+  --primary: #83bce6;
+  --primary-deep: #5f9fce;
+  --text-main: #1f3446;
+  --text-sub: #5f7385;
+  --card: #ffffff;
+  --border-soft: #dceaf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg-warm) 100%);
+  color: var(--text-main);
+  font-family: var(--font-inter), Inter, sans-serif;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.daen-container {
+  margin: 0 auto;
+  width: min(1120px, calc(100% - 2rem));
+}
+
+.section-card {
+  background: var(--card);
+  border: 1px solid var(--border-soft);
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 30px rgba(73, 117, 151, 0.08);
+}
+
+.soft-button {
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+}
+
+.soft-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(96, 147, 184, 0.22);
+}
+
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 520ms ease, transform 520ms ease;
+}
+
+.scroll-fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
