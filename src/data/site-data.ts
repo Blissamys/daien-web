@@ -11,13 +11,13 @@ export const productVariants: ProductVariant[] = [
     name: "Daneenon Portable Bed Bath Machine - Standard Set",
     price: "€699",
     note: "Main unit + waterproof hose + gentle spray head"
-  },
-  {
-    id: "care-plus",
-    name: "Daneenon Portable Bed Bath Machine - Care Plus Set",
-    price: "€849",
-    note: "Includes Standard Set + extra battery + comfort towel kit"
   }
+  // {
+  //   id: "care-plus",
+  //   name: "Daneenon Portable Bed Bath Machine - Care Plus Set",
+  //   price: "€849",
+  //   note: "Includes Standard Set + extra battery + comfort towel kit"
+  // }
 ];
 
 export const faqData = [

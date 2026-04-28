@@ -46,7 +46,7 @@ export default async function ProductPage({ searchParams }: ProductPageProps) {
                 Safe, warm, and portable bedside bathing.Daneenon brings comfort to users with limited mobility, without the hassle of transfers.
               </p>
               <div className="mt-5 flex flex-wrap gap-2 text-sm">
-                {["Portable", "Constant Temperature", "Waterproof", "No Need to Leave Bed"].map((tag) => (
+                {["Portable", "Safety", "Constant Temperature", "Waterproof", "No Need to Leave Bed"].map((tag) => (
                   <span key={tag} className="rounded-full bg-sky-100 px-3 py-1 text-sky-700">
                     {tag}
                   </span>
