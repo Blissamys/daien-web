@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { cookies } from "next/headers";
 
-const COOKIE_NAME = "daen_admin_auth";
+const COOKIE_NAME = "Daneenon_admin_auth";
 
 function sha256(value: string): string {
   return crypto.createHash("sha256").update(value).digest("hex");

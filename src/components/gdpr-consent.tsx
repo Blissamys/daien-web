@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const KEY = "daen-gdpr-consent-v1";
+const KEY = "Daneenon-gdpr-consent-v1";
 
 export default function GDPRConsent() {
   const [open, setOpen] = useState(() => {

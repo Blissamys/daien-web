@@ -40,7 +40,7 @@ export default async function AdminLaunchPage() {
   const checkedAt = new Date().toISOString();
 
   return (
-    <div className="daen-container pb-12 pt-6">
+    <div className="Daneenon-container pb-12 pt-6">
       <div className="section-card p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>

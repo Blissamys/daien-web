@@ -64,7 +64,7 @@ export default async function AdminOrdersPage({ searchParams }: AdminOrdersPageP
   const clearPresetHref = `/admin/orders?from=&to=&q=${encodeURIComponent(q)}&sort=${encodeURIComponent(sort)}&limit=${pageSize}&page=1`;
 
   return (
-    <div className="daen-container pb-12 pt-6">
+    <div className="Daneenon-container pb-12 pt-6">
       <div className="section-card p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
