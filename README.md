@@ -1,4 +1,4 @@
-# Daen Independent Station (Next.js + Tailwind CSS)
+# Daneenon Independent Station (Next.js + Tailwind CSS)
 
 Production-ready front-end for:
 - Homepage (Level 1)
@@ -66,8 +66,8 @@ The Stripe flow is already connected with a secure server route:
 
 1. Sign in to [Stripe Dashboard](https://dashboard.stripe.com/).
 2. Go to **Product Catalog** and create:
-   - Daen Portable Bed Bath Machine - Standard Set
-   - Daen Portable Bed Bath Machine - Care Plus Set
+   - Daneenon Portable Bed Bath Machine - Standard Set
+   - Daneenon Portable Bed Bath Machine - Care Plus Set
 3. For each product, create a one-time price.
 4. Copy each **Price ID** (looks like `price_xxx`).
 

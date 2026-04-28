@@ -2,18 +2,22 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+// 直接从同级 images 文件夹导入本地图片
+import slide1 from "../images/home1.png";
+import slide2 from "../images/home2.png";
+import slide3 from "../images/home3.png";
 
 const slides = [
   {
-    src: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80",
-    alt: "Caregiver using Daen beside a bed"
+    src: slide1,
+    alt: "Caregiver using Daneenon beside a bed"
   },
   {
-    src: "https://images.unsplash.com/photo-1576765607924-bd349a1af65e?auto=format&fit=crop&w=1200&q=80",
+    src: slide2,
     alt: "Portable hygiene care setup in bedroom"
   },
   {
-    src: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    src: slide3,
     alt: "Close view of soft warm-water care"
   }
 ];
@@ -34,7 +38,7 @@ export default function ImageCarousel() {
       <div className="relative h-[220px] w-full sm:h-[320px]">
         {slides.map((slide, i) => (
           <Image
-            key={slide.src}
+            key={i}
             src={slide.src}
             alt={slide.alt}
             fill

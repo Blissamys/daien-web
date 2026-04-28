@@ -8,53 +8,77 @@ export type ProductVariant = {
 export const productVariants: ProductVariant[] = [
   {
     id: "standard",
-    name: "Daen Portable Bed Bath Machine - Standard Set",
+    name: "Daneenon Portable Bed Bath Machine - Standard Set",
     price: "€699",
     note: "Main unit + waterproof hose + gentle spray head"
-  },
-  {
-    id: "care-plus",
-    name: "Daen Portable Bed Bath Machine - Care Plus Set",
-    price: "€849",
-    note: "Includes Standard Set + extra battery + comfort towel kit"
   }
+  // {
+  //   id: "care-plus",
+  //   name: "Daneenon Portable Bed Bath Machine - Care Plus Set",
+  //   price: "€849",
+  //   note: "Includes Standard Set + extra battery + comfort towel kit"
+  // }
 ];
 
 export const faqData = [
   {
-    q: "Can this device treat skin conditions or medical diseases?",
-    a: "No. Daen is a hygiene support device for bed bathing and comfort care only. It is not intended to diagnose, treat, cure, or prevent any disease."
+    q: "Who is this device suitable for?",
+    a: "Daneenon is designed for people with reduced mobility, including long-term bedridden elders, post-surgery patients, and those who cannot easily leave their beds."
   },
   {
-    q: "Is it suitable for long-term bedridden elders?",
-    a: "Yes. Daen is designed for caregivers and families supporting people with reduced mobility, including long-term bedside care scenarios."
+    q: "Do I need to move the user out of bed to use it?",
+    a: "No. The device supports full in-bed bathing, eliminating the need to move or lift the user, reducing caregiver strain and preserving dignity."
   },
   {
     q: "How does the constant-temperature feature work?",
-    a: "The system is engineered to keep water flow in a comfortable range after setup. Caregivers should still verify safe temperature before each use."
+    a: "The system maintains a comfortable water temperature after setup. Always verify the water temperature is safe for the user before each use."
   },
   {
-    q: "Do I need to move the person out of bed?",
-    a: "No. Daen supports in-bed bathing workflows to reduce lifting strain and preserve dignity."
+    q: "How do I install and replace the sponge head?",
+    a: "Align the sponge head with the shower slot and press firmly until you hear a 'click'. The silicone head uses the same installation method."
+  },
+  {
+    q: "What is the capacity of the water tanks?",
+    a: "Both the clean water tank and wastewater tank have a capacity of 4.6L. Do not fill the wastewater tank beyond the marked maximum water level."
+  },
+  {
+    q: "What kind of water should I use for the device?",
+    a: "We recommend using tap water or municipal water. Distilled or pure water may cause false water level alerts on the device."
+  },
+  {
+    q: "How do I clean the water tanks and sponge head?",
+    a: "Rinse the tanks with mild detergent and clean water. Soak the sponge head in a non-corrosive cleaning solution, gently scrub, and air dry in a cool place."
+  },
+  {
+    q: "What should I do if the shower has no water output?",
+    a: "Turn off the power and check the water pipe connections. Reconnect the pipes and restart the machine. If the problem persists, stop use and contact customer service."
+  },
+  {
+    q: "How to use body wash with the machine?",
+    a: "Mix the dedicated body wash with water at a ratio of 1:200. Only use our dedicated body wash; do not add other foaming body washes to avoid damaging the device."
+  },
+  {
+    q: "What is the return and exchange policy?",
+    a: "For hygiene reasons, opened and used skin-contact products do not support 7-day no-reason returns. For quality issues, contact us with your product and order number for assistance."
   }
 ];
 
 export const features = [
   {
-    title: "Portable for home and care facility use",
-    desc: "Compact body and easy-carry form make daily bed bathing practical in different rooms and settings."
+    title: "Innovative Waterless Suction Bathing",
+    desc: "Patented back-suction technology delivers a hygienic, skin-friendly bath while keeping the surrounding area clean and dry."
   },
   {
-    title: "Stable warm-water experience",
-    desc: "Comfort-focused temperature control supports gentle cleaning routines for sensitive users."
+    title: "Constant-Temperature Bedside Bathing",
+    desc: "InstanHot X instant heating provides stable warm water at bedside, for a comfortable bath without leaving the bed."
   },
   {
-    title: "Waterproof build for safe operation",
-    desc: "Designed with sealed and splash-resistant structure to support bedside bathing tasks."
+    title: "SPA-style Hydrotherapy Massage",
+    desc: "Circulating warm water with simulated massage action gently cleanses and soothes skin, promoting circulation and comfort."
   },
   {
-    title: "No bed exit required",
-    desc: "Allows caregivers to complete hygiene support while the person remains in bed."
+    title: "Lightweight, All-in-One Portable Design",
+    desc: "Compact backpack-style form is easy to carry and operate, practical for both home and care facility use."
   }
 ];
 

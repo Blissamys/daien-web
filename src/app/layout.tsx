@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Daen Portable Bed Bath Machine",
+  title: "Daneenon Portable Bed Bath Machine",
   description:
     "Portable bedside hygiene support system with warm water comfort, waterproof design, and no need to leave bed."
 };

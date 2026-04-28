@@ -1,7 +1,7 @@
 {
   "name": "cursorshaw",
   "version": "1.0.0",
-  "description": "Daen independent station - Next.js + Tailwind",
+  "description": "Daneenon independent station - Next.js + Tailwind",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

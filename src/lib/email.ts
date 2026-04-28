@@ -19,12 +19,12 @@ export async function sendOrderEmails(order: PaidOrder): Promise<"sent" | "skipp
     await resend.emails.send({
       from: fromEmail,
       to: order.customerEmail,
-      subject: "Daen Order Confirmation",
+      subject: "Daneenon Order Confirmation",
       html: `
         <p>Thank you for your order.</p>
         <p><strong>Order ID:</strong> ${order.checkoutSessionId}</p>
         <p><strong>Amount:</strong> ${amount}</p>
-        <p>Your Daen team will contact you with shipping updates.</p>
+        <p>Your Daneenon team will contact you with shipping updates.</p>
       `
     });
   }
@@ -33,7 +33,7 @@ export async function sendOrderEmails(order: PaidOrder): Promise<"sent" | "skipp
     await resend.emails.send({
       from: fromEmail,
       to: adminEmail,
-      subject: "New Daen Paid Order",
+      subject: "New Daneenon Paid Order",
       html: `
         <p>A new paid order has been received.</p>
         <p><strong>Order ID:</strong> ${order.checkoutSessionId}</p>
